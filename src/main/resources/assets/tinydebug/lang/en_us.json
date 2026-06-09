@@ -1,0 +1,17 @@
+{
+  "key.category.tinydebug.main": "TinyDebug",
+  "key.tinydebug.toggle_overlay": "Toggle Overlay",
+  "key.tinydebug.cycle_preset": "Cycle Preset",
+  "key.tinydebug.copy_coordinates": "Copy Coordinates",
+  "key.tinydebug.hold_expanded": "Hold Expanded Overlay",
+  "modmenu.descriptionTranslation.tinydebug": "Clean debug info, without the F3 wall.",
+  "screen.tinydebug.title": "TinyDebug",
+  "screen.tinydebug.subtitle": "Clean debug info, without the F3 wall.",
+  "screen.tinydebug.overlay_settings": "Toggle Overlay",
+  "screen.tinydebug.cycle_preset": "Cycle Preset",
+  "screen.tinydebug.compact_layout": "Compact Layout",
+  "screen.tinydebug.author": "AUTHOR: packofblocks",
+  "screen.tinydebug.author.hovered": "AUTHOR: [ packofblocks█ ]",
+  "screen.tinydebug.author.copied": "Copied packofblocks to clipboard",
+  "screen.tinydebug.author.name": "packofblocks"
+}

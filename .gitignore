@@ -1,0 +1,15 @@
+﻿.gradle/
+build/
+out/
+.idea/
+*.iml
+
+run/
+logs/
+crash-reports/
+
+*.zip
+*.rar
+*.7z
+*.jar
+!gradle-wrapper.jar

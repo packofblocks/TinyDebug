@@ -1,0 +1,31 @@
+﻿{
+    "schemaVersion":  1,
+    "id":  "tinydebug",
+    "version":  "${version}",
+    "name":  "TinyDebug",
+    "description":  "A clean, tiny, client-side debug overlay for coordinates, FPS, light, target blocks, portal math, and last death position.",
+    "icon":  "icon.png",
+    "authors":  [
+                    "packofblocks"
+                ],
+    "contact":  {
+                    "sources":  "https://github.com/Dev-Joe85/TinyDebug",
+                    "issues":  "https://github.com/Dev-Joe85/TinyDebug/issues"
+                },
+    "license":  "MIT",
+    "environment":  "client",
+    "entrypoints":  {
+                        "client":  [
+                                       "com.packofblocks.tinydebug.TinyDebugClient"
+                                   ],
+                        "modmenu":  [
+                                        "com.packofblocks.tinydebug.compat.TinyDebugModMenuCompat"
+                                    ]
+                    },
+    "depends":  {
+                    "fabricloader":  "\u003e=0.19.3",
+                    "minecraft":  "~26.1.2",
+                    "java":  "\u003e=25",
+                    "fabric-api":  "*"
+                }
+}
