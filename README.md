@@ -2,7 +2,7 @@
 
 TinyDebug is a clean client-side Fabric debug overlay for Minecraft 26.1.2.
 
-It is designed to replace the need to stare at the full F3 wall for common survival, building, and portal-linking information.
+It is designed to replace the need to stare at the long, unnecessary F3 wall that casual players dont need.
 
 ## Features
 
